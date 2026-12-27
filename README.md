@@ -11,6 +11,7 @@
 <a href="https://www.linkedin.com/in/kinzakareem">
   <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+<a href="mailto:dsanalystkinza@gmail.com"><img src="https://img.shields.io/badge/Email-dsanalystkinza%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Google%20AI%20%26%20Data%20Analytics-Certified-FF69B4?style=for-the-badge&logo=google&logoColor=white" alt="Google certified"/>
 
 </div>
@@ -104,16 +105,16 @@ I'm a **BS Data Science student at Baba Guru Nanak University**, passionate abou
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codewithkinza88&theme=rose_pine" alt="GitHub stats" height="165"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codewithkinza88&theme=rose_pine" alt="Top languages" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codewithkinza88&theme=tokyonight" alt="GitHub stats" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codewithkinza88&theme=tokyonight" alt="Top languages" height="165"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=codewithkinza88&theme=rose-pine&hide_border=true&background=FFF0F5&ring=E75480&fire=FF69B4&currStreakLabel=E75480" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=codewithkinza88&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithkinza88&bg_color=FFF0F5&color=E75480&line=FF69B4&point=DDA0DD&area=true&hide_border=true" alt="Activity graph" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithkinza88&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="95%"/>
 
 </div>
 
@@ -122,6 +123,7 @@ I'm a **BS Data Science student at Baba Guru Nanak University**, passionate abou
 ## 🌐 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/kinzakareem
+- 📧 Email: dsanalystkinza@gmail.com
 - 💻 GitHub: https://github.com/codewithkinza88
 
 ---
