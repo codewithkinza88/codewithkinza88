@@ -104,8 +104,8 @@ I'm a **BS Data Science student at Baba Guru Nanak University**, passionate abou
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=codewithkinza88&show_icons=true&theme=rose_pine&hide_border=true&bg_color=FFF0F5&title_color=E75480&icon_color=FF69B4&text_color=6B4C7A" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithkinza88&layout=compact&theme=rose_pine&hide_border=true&bg_color=FFF0F5&title_color=E75480&text_color=6B4C7A" alt="Top languages" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codewithkinza88&theme=rose_pine" alt="GitHub stats" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codewithkinza88&theme=rose_pine" alt="Top languages" height="165"/>
 
 <br/>
 
